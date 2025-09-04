@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>رابط التفقد</title>
+  <form action="C:\Users\HP\Desktop\فورم حضور/check.php" method="post">
+
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* رأس الصفحة */
+    .header-container {
+      display: flex;
+      justify-content: center; /* يوسّط العناصر أفقياً */
+      align-items: center;     /* يوسّط العناصر عمودياً */
+      gap: 15px;               /* مسافة بين الشعار والاسم */
+      padding: 30px 15px 10px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .header-container img {
+      max-width: 80px;
+      height: auto;
+    }
+
+    .academy-name {
+      font-size: 24px;
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    /* حاوية الفورم */
+    .container {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 350px;
+      margin: 30px auto; /* مسافة من الأعلى */
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #007bff;
+    }
+
+    label {
+      display: block;
+      text-align: right;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.5);
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #007bff;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="header-container">
+    <img src="unnamed.jpg" alt="شعار الأكاديمية">
+    <div class="academy-name">Administrative Services</div>
+  </header>
+
+  <!-- الفورم -->
+  <div class="container">
+    <h2>تفقد الحضور</h2>
+    <form action="check.php" method="post">
+      <label>رقم الجلسة:</label>
+      <input type="text" name="session" required>
+
+      <label>الاسم:</label>
+      <input type="text" name="name" required>
+
+      <button type="submit">تسجيل الحضور</button>
+    </form>
+  </div>
+
+</body>
+</html>
